@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinique dentaire LE RÉCONFORT</title>
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 40px;
+      background: white;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #004d66;
+    }
+
+    nav a {
+      margin: 0 30px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .hero {
+      margin-top: 90px;
+      background: url('https://allarassemjonathan.github.io/main-image-reconfort.jpeg');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      color: white;
+      padding-left: 60px;
+    }
+
+    .hero .text-box {
+      max-width: 450px;
+      background: none;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .cta-btn {
+      background: #ff9900;
+      padding: 15px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 32px;
+      color: #004d66;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .contact-box {
+      background: #f7f7f7;
+      padding: 40px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .contact-box p {
+      font-size: 18px;
+    }
+    .map-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="location.href='/'" style="cursor:pointer;">
+    Clinique dentaire La Renaissance
+  </div>
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Tarifs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="text-box">
+    <h1>Confiance pour la vie</h1>
+    <p style="color: white">Située à Médina — votre sourire est notre priorité.</p>
+    <a href="#contact" class="cta-btn">Prendre rendez-vous</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div id = "about">
+  <h2>Cabinet Dentaire La Renaissance à Dakar</h2>
+  <p>
+    Le Cabinet Dentaire La Renaissance est un cabinet sénégalais moderne situé à Médina, Dakar. 
+    Notre mission est d’offrir des soins dentaires accessibles, 
+    de haute qualité et réalisés avec les technologies de pointe dans un environnement serein,
+    professionnel et profondément humain.
+  </p>
+  </div>
+  <div id="about-sacko">
+  <h2>À propos du Dr. Sacko</h2>
+  <p>
+    Le cabinet est fièrement dirigé par le <strong>Docteur Sacko</strong>, un expert reconnu dans le domaine de la médecine dentaire au Sénégal.
+    Son expérience approfondie, sa passion pour la santé bucco-dentaire et son engagement envers l’excellence
+    garantissent à chaque patient des soins personnalisés, fiables et innovants.
+  </p>
+  </div>
+  <!-- SERVICES -->
+<div id="services">
+  <h2>Nos Services</h2>
+  <p>
+    Soins dentaires modernes : examens, extractions, blanchiment, détartrage, prothèses, soins esthétiques,
+    traitements de caries, urgences dentaires, et bien plus — avec une approche centrée sur le confort du patient.
+  </p>
+</div>
+<!-- PRICING -->
+<div id="pricing">
+  <h2>Tarifs</h2>
+  <p>
+    Nos tarifs sont pensés pour rester accessibles tout en garantissant des soins de haute qualité.
+    Pour obtenir une estimation précise, veuillez nous contacter directement.
+  </p>
+</div>
+<!-- CONTACT -->
+<div id="contact">
+  <h2>Contact & Localisation</h2>
+  <p>
+    Le cabinet est idéalement situé à <strong>Rue 22, Médina, Dakar, Sénégal</strong>, 
+    un emplacement central et facile d’accès.
+  </p>
+  <br>
+
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9886.511886226868!2d-17.453834263851988!3d14.684261680800343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec17258852ddc0b%3A0x17ad6fde0be8ecf!2sRue%2022%2C%20Dakar%2C%20Senegal!5e0!3m2!1sen!2sus!4v1764255546610!5m2!1sen!2sus" 
+      width="1000" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <div class="contact-box">
+    <p><strong>Email :</strong> cablarenaissance@gmail.com</p>
+    <p><strong>Téléphone :</strong> (221) 78 635 95 65</p>
+    <p><strong>Adresse :</strong> Rue 22, Médina, Dakar, Sénégal</p>
+  </div>
+</div>
+</section>
+
+</body>
+</html>
